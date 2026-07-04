@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catchub</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            font-family:'Montserrat',sans-serif;
+            background:#fafafa;
+            color:#333;
+        }
+
+        .container{
+            width:1150px;
+            max-width:92%;
+            margin:auto;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+        }
+
+        .hero{
+            padding:80px 0;
+        }
+
+        .left{
+            width:40%;
+        }
+
+        .right{
+            width:50%;
+            text-align:right;
+        }
+
+        .right img{
+            width:100%;
+        }
+
+        .logo{
+            width:250px;
+            margin-bottom:20px;
+        }
+
+        .left h2{
+            letter-spacing:4px;
+            font-size:28px;
+            font-weight:700;
+            margin-bottom:15px;
+        }
+
+        .left p{
+            font-size:22px;
+            color:#666;
+        }
+
+        .custom-img {
+            width: 100%;
+            max-width: 320px;
+            height: auto;
+            display: block;
+            margin-top: 25px;
+            border-radius: 8px;
+        }
+
+        .store{
+            display:flex;
+            gap:15px;
+            margin-top:40px;
+        }
+
+        .store img{
+            width:170px;
+        }
+
+        .section{
+            padding:120px 0;
+        }
+
+        .reverse{
+            flex-direction:row-reverse;
+        }
+
+        .image{
+            width:50%;
+        }
+
+        .image img{
+            width:100%;
+        }
+
+        .content{
+            width:40%;
+            text-align:center;
+        }
+
+        .content h3{
+            font-size:34px;
+            letter-spacing:8px;
+            margin-bottom:30px;
+        }
+
+        .content p{
+            font-size:28px;
+            color:#666;
+            line-height:1.5;
+        }
+
+        .future{
+            padding:120px 0;
+        }
+
+        .vector{
+            width:100%;
+            opacity:.2;
+            margin-bottom:40px;
+        }
+
+        .download{
+            text-align:center;
+            padding:80px 20px;
+        }
+
+        .download h4{
+            font-size:24px;
+            margin-bottom:30px;
+            font-weight:500;
+        }
+
+        .download .store{
+            justify-content:center;
+        }
+
+        .download p{
+            margin-top:40px;
+            font-size:22px;
+            color:#666;
+        }
+
+        .download span{
+            color:#4ba2ff;
+        }
+
+        .footer-logo{
+            width:55px;
+            margin-top:40px;
+        }
+
+        @media(max-width:992px){
+            .container{ flex-direction:column; text-align:center; }
+            .left, .right, .image, .content{ width:100%; }
+            .right, .image{ margin-top:50px; }
+            .reverse{ flex-direction:column; }
+            .store{ justify-content:center; }
+            .logo{ margin:auto auto 25px; }
+            .custom-img { margin: 25px auto 0; }
+            .content{ margin-top:60px; }
+            .section, .future{ padding:80px 0; }
+            .content h3{ font-size:28px; }
+            .content p{ font-size:22px; }
+        }
+
+        @media(max-width:600px){
+            .store{ flex-direction:column; align-items:center; }
+            .store img{ width:180px; }
+            .left h2{ font-size:20px; }
+            .left p, .content p{ font-size:18px; }
+            .content h3{ font-size:22px; letter-spacing:4px; }
+        }
+    </style>
+</head>
+
+<body>
+
+    <section class="hero">
+        <div class="container">
+            <div class="left">
+                <img src="logo.png" class="logo">
+                <h2>WATCH. COMMUNICATE. CREATE.</h2>
+                <p>Everything you need to socialise</p>
+                
+                <img src="image_b9d90f.png" class="custom-img" alt="New Feature Image">
+
+                <div class="store">
+                    <img src="play_store.png">
+                    <img src="app_store.png">
+                </div>
+            </div>
+            <div class="right">
+                <img src="top_screens.png">
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container reverse">
+            <div class="image">
+                <img src="sec_screens.png">
+            </div>
+            <div class="content">
+                <h3>CHANNELS</h3>
+                <p>Enjoy the videos and music you love. Create your own business or entertainment channel.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="content">
+                <h3>MESSAGES</h3>
+                <p>Communicate seamlessly. Create your own professional or social group chat</p>
+            </div>
+            <div class="image">
+                <img src="thhh_screens.png">
+            </div>
+        </div>
+    </section>
+
+    <section class="future">
+        <div class="container">
+            <div class="image">
+                <img src="for_screens.png">
+            </div>
+            <div class="content">
+                <img src="vectors.png" class="vector">
+                <h3>IN FUTURE</h3>
+                <p>Communicate seamlessly. Create your own professional or social group chat</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="download">
+        <h4>For download click here:</h4>
+        <div class="store">
+            <img src="play_store.png">
+            <img src="app_store.png">
+        </div>
+        <p>Any questions? Feel free to <span>CONTACT US</span></p>
+        <img src="peratude.png" class="footer-logo">
+    </section>
+
+</body>
+</html>
